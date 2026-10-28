@@ -1,0 +1,20 @@
+id,mata_kuliah,kelompok,dosen,jumlah_mhs
+1,Metodologi Penelitian,V-A,Felicia Sylviana,35
+2,Metodologi Penelitian,V-B,Devi Karolita,35
+3,Analisis dan Desain Perangkat Lunak,V-A,Ressa Priskila,35
+4,Analisis dan Desain Perangkat Lunak,V-B,Deddy Ronaldo,35
+5,Keamanan Data dan Informasi,V-A,Agus Sehatman Saragih,35
+6,Keamanan Data dan Informasi,V-B,Septian Geges,35
+7,Pengolahan Citra Digital,V-A,Deddy Ronaldo,35
+8,Pengolahan Citra Digital,V-B,Nahumi Nugrahaningsih,35
+9,Jaringan Syaraf Tiruan,V-A,Septian Geges,35
+10,Jaringan Syaraf Tiruan,V-B,Nahumi Nugrahaningsih,35
+11,Data Mining,V-A,Nahumi Nugrahaningsih,35
+12,Data Mining,V-B,Efrans Christian,35
+13,Pancasila,V-A;V-B,Dody Ariyantho Kusma Wijaya,70
+14,Penjaminan Mutu Perangkat Lunak,VII,Deddy Ronaldo,30
+15,Requirement Engineering,VII,Ressa Priskila,30
+16,Administrasi Basis Data,VII,Devi Karolita,30
+17,Visualisasi Data,VII,Ariesta Lestari,30
+18,Deep Learning,VII,Novera Kristianti,30
+19,Algoritma Genetik (MKP),VII,Novera Kristianti,30
