@@ -2,7 +2,6 @@
 
 Proyek kelompok mata kuliah Algoritma Genetik. Sistem membuat jadwal kuliah tanpa bentrok
 untuk data Semester V dan VII dari Jadwal Khusus TI UPR Ganjil 2026/2027.
-Semua operator AG ditulis sendiri (tanpa DEAP atau PyGAD).
 
 ## Struktur folder
 
@@ -31,7 +30,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Browser akan terbuka otomatis (alamat bawaan `http://localhost:8501`). Di sidebar kamu bisa
+Browser akan terbuka otomatis (alamat bawaan `http://localhost:8501`). Di sidebar Anda bisa
 mengunggah CSV sendiri (opsional), mengatur parameter AG, memilih seleksi dan crossover,
 lalu klik **Jalankan AG**. Halaman menampilkan metrik, grafik konvergensi, jadwal per hari,
 dan tombol unduh CSV dan Excel. Isi "Jumlah run" dengan 10 atau lebih untuk mendapat rekap
@@ -89,7 +88,7 @@ Opsi lain: `--runs`, `--pop`, `--generasi`, `--pc`, `--pm`, `--elit`,
 2. Dosen yang dipakai adalah kolom koordinator. Dosen pendamping belum dimasukkan.
 3. Pancasila tidak punya kelas A atau B, jadi dianggap milik kelompok V-A dan V-B sekaligus.
 4. Jumlah mahasiswa per kelas dan kapasitas ruang tidak ada di jadwal asli. Angka di file
-   CSV hanya perkiraan sementara, **ganti dengan data sebenarnya atau tulis sebagai asumsi**.
+   CSV hanya perkiraan sementara dan dinyatakan sebagai asumsi.
 5. Slot ke-5 (17.00-19.30) adalah tambahan agar jumlah slot per hari menjadi 5.
 6. Kendala lunak (preferensi waktu dosen, jeda sesi mahasiswa) hanya didefinisikan di
    laporan dan belum dimasukkan ke fitness. Itu bagian pengembangan UAS.
