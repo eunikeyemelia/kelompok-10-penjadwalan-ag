@@ -75,7 +75,7 @@ Opsi lain: `--runs`, `--pop`, `--generasi`, `--pc`, `--pm`, `--elit`,
 - **Kromosom:** list integer sepanjang 19 gen. Gen ke-i adalah posisi sesi ke-i,
   dikodekan `slot * jumlah_ruang + ruang` (slot 0-24 = 5 hari x 5 slot).
 - **Fitness:** `1 / (1 + total pelanggaran kendala keras)`. Nilai 1.0 berarti jadwal valid.
-- **Kendala keras:** dosen tidak mengajar dua sesi di slot sama, ruang tidak dipakai dua
+- **Kendala keras (hard constraint):** dosen tidak mengajar dua sesi di slot sama, ruang tidak dipakai dua
   sesi di slot sama, kelompok mahasiswa tidak bentrok, kapasitas ruang mencukupi.
 - **Operator:** inisialisasi acak, seleksi roulette wheel dan turnamen (k = 3),
   crossover satu titik dan uniform, mutasi acak per gen, elitisme.
@@ -90,7 +90,7 @@ Opsi lain: `--runs`, `--pop`, `--generasi`, `--pc`, `--pm`, `--elit`,
 4. Jumlah mahasiswa per kelas dan kapasitas ruang tidak ada di jadwal asli. Angka di file
    CSV hanya perkiraan sementara dan dinyatakan sebagai asumsi.
 5. Slot ke-5 (17.00-19.30) adalah tambahan agar jumlah slot per hari menjadi 5.
-6. Kendala lunak (preferensi waktu dosen, jeda sesi mahasiswa) hanya didefinisikan di
+6. Kendala lunak/soft constraint (preferensi waktu dosen, jeda sesi mahasiswa) hanya didefinisikan di
    laporan dan belum dimasukkan ke fitness. Itu bagian pengembangan UAS.
 
 ## Pembagian peran dan file yang relevan
