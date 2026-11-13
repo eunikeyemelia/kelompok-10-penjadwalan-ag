@@ -81,7 +81,7 @@ Opsi lain: `--runs`, `--pop`, `--generasi`, `--pc`, `--pm`, `--elit`,
   crossover satu titik dan uniform, mutasi acak per gen, elitisme.
 - **Parameter awal:** populasi 100, maksimum 500 generasi, pc 0,8, pm 0,05, elit 2.
 
-## Asumsi data (wajib ditulis di laporan)
+## Asumsi data
 
 1. Satu mata kuliah pada satu kelas dihitung satu sesi, dan semua sesi menempati satu slot
    walau SKS-nya berbeda.
@@ -91,17 +91,7 @@ Opsi lain: `--runs`, `--pop`, `--generasi`, `--pc`, `--pm`, `--elit`,
    CSV hanya perkiraan sementara dan dinyatakan sebagai asumsi.
 5. Slot ke-5 (17.00-19.30) adalah tambahan agar jumlah slot per hari menjadi 5.
 6. Kendala lunak/soft constraint (preferensi waktu dosen, jeda sesi mahasiswa) hanya didefinisikan di
-   laporan dan belum dimasukkan ke fitness. Itu bagian pengembangan UAS.
-
-## Pembagian peran dan file yang relevan
-
-| Peran | Bagian utama |
-|---|---|
-| Ketua / Analis Masalah | `data/*.csv`, bab Pemodelan Masalah |
-| Programmer Inti AG | operator dan `jalankan_ga` di `ga_penjadwalan.py` |
-| Programmer Fitness & Validasi | `rincian_pelanggaran`, `fitness`, `test_fitness.py` |
-| Analis Eksperimen | `jalankan_banyak`, `rekap_run`, `plot_konvergensi`, `--bandingkan` |
-| Penulis & Presenter | laporan, slide, README ini |
+   laporan dan belum dimasukkan ke fitness. Itu bagian pengembangan UAS. |
 
 Antarmuka (`app.py`) hanya memanggil fungsi di `ga_penjadwalan.py`, jadi hasilnya sama
 dengan menjalankan lewat terminal atau notebook.
