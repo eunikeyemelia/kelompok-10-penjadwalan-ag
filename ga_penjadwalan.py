@@ -1,7 +1,6 @@
 """
 Algoritma Genetika untuk Penjadwalan Kuliah (Tahap UTS)
 -------------------------------------------------------
-Semua operator genetika ditulis sendiri (tanpa DEAP/PyGAD).
 
 Representasi kromosom:
     Kromosom = list integer sepanjang jumlah sesi.
@@ -32,7 +31,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 # ---------------------------------------------------------------------------
-# KONFIGURASI WAKTU (silakan sesuaikan, jelaskan di laporan)
+# KONFIGURASI WAKTU
 # ---------------------------------------------------------------------------
 HARI = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat"]
 JAM_SLOT = [
