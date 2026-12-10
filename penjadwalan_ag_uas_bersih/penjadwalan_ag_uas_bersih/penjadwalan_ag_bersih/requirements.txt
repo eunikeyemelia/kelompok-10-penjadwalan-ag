@@ -1,0 +1,5 @@
+pandas
+matplotlib
+openpyxl
+scipy
+streamlit>=1.50

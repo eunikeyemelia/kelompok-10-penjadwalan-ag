@@ -1,0 +1,50 @@
+id,mata_kuliah,kelompok,dosen,jumlah_mhs
+1,Aljabar Linear Matriks,I-A,Felicia Sylviana,35
+2,Aljabar Linear Matriks,I-B,Enny Dwi Oktaviani,35
+3,Metodologi Penelitian,V-A,Felicia Sylviana,35
+4,Metodologi Penelitian,V-B,Devi Karolita,35
+5,Analisis dan Desain Perangkat Lunak,V-A,Ressa Priskila,35
+6,Analisis dan Desain Perangkat Lunak,V-B,Deddy Ronaldo,35
+7,Logika Diskrit,I-A,Widiatry,35
+8,Logika Diskrit,I-B,Efrans Christian,35
+9,Arsitektur dan Organisasi Komputer,I-A,Jadiaman Parhusip,35
+10,Arsitektur dan Organisasi Komputer,I-B,Rony Teguh,35
+11,Keamanan Data dan Informasi,V-A,Agus Sehatman Saragih,35
+12,Keamanan Data dan Informasi,V-B,Septian Geges,35
+13,Pemrograman Berorientasi Objek,III-A,Widiatry,35
+14,Pemrograman Berorientasi Objek,III-B,Efrans Christian,35
+15,Pengolahan Citra Digital,V-A,Deddy Ronaldo,35
+16,Pengolahan Citra Digital,V-B,Nahumi Nugrahaningsih,35
+17,Algoritma dan Pemrograman I,I-A,Widiatry,35
+18,Algoritma dan Pemrograman I,I-B,Abertun Sagit Sahay,35
+19,Penjaminan Mutu Perangkat Lunak,VII,Deddy Ronaldo,30
+20,Pengantar Teknik Informatika,I-A,Felicia Sylviana,35
+21,Pengantar Teknik Informatika,I-B,Jadiaman Parhusip,35
+22,Interaksi Manusia dan Komputer,III-A,Devi Karolita,35
+23,Interaksi Manusia dan Komputer,III-B,Licantik,35
+24,Requirement Engineering,VII,Ressa Priskila,30
+25,Sistem Digital,I-A,Nahumi Nugrahaningsih,35
+26,Sistem Digital,I-B,Septian Geges,35
+27,Kompleksitas Algoritma,III-A,Agus Sehatman Saragih,35
+28,Kompleksitas Algoritma,III-B,Ariesta Lestari,35
+29,Jaringan Syaraf Tiruan,V-A,Septian Geges,35
+30,Jaringan Syaraf Tiruan,V-B,Nahumi Nugrahaningsih,35
+31,Administrasi Basis Data,VII,Devi Karolita,30
+32,Kecerdasan Buatan,III-A,Ariesta Lestari,35
+33,Kecerdasan Buatan,III-B,Rony Teguh,35
+34,Pancasila,V-A;V-B,Dody Ariyantho Kusma Wijaya,70
+35,Bahasa Inggris,III-A;III-B,Muhammad Rezeki,70
+36,Kalkulus I,I-A;I-B,Abertun Sagit Sahay,70
+37,Data Mining,V-A,Nahumi Nugrahaningsih,35
+38,Data Mining,V-B,Efrans Christian,35
+39,Visualisasi Data,VII,Ariesta Lestari,30
+40,Jaringan Komputer,III-A,Agus Sehatman Saragih,35
+41,Jaringan Komputer,III-B,Septian Geges,35
+42,Basis Data I,III-A,Devi Karolita,35
+43,Basis Data I,III-B,Efrans Christian,35
+44,Deep Learning,VII,Novera Kristianti,30
+45,Agama Kristen,III-A;III-B,Suryadi,20
+46,Agama Hindu/Kaharingan,III-A;III-B,Dhanu Pitoyo,20
+47,Agama Katolik,III-A;III-B,Yosep,20
+48,Agama Islam,III-A;III-B,Syamhudian Noor,20
+49,Algoritma Genetik (MKP),VII,Novera Kristianti,30

@@ -1,0 +1,4 @@
+pembanding,rata2_AG_UAS,rata2_pembanding,p_value,berbeda_nyata_5persen
+AG versi UTS,0,66.53333333333333,1.20192348181674e-12,True
+Simulated Annealing,0,0.13333333333333333,0.04177393035130319,True
+Hill Climbing,0,0.0,1.0,False

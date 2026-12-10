@@ -1,0 +1,50 @@
+hari,slot,jam,ruang,mata_kuliah,kelompok,dosen
+Senin,1,07.00-09.30,AUDIT,Kompleksitas Algoritma,III-B,Ariesta Lestari
+Senin,1,07.00-09.30,FT8,Aljabar Linear Matriks,I-A,Felicia Sylviana
+Senin,1,07.00-09.30,GKTA-LT4,Logika Diskrit,I-B,Efrans Christian
+Senin,1,07.00-09.30,GKTA-LT5,Jaringan Syaraf Tiruan,V-A,Septian Geges
+Senin,2,09.30-12.00,FT6,Pemrograman Berorientasi Objek,III-B,Efrans Christian
+Senin,2,09.30-12.00,FT9,Aljabar Linear Matriks,I-B,Enny Dwi Oktaviani
+Senin,3,12.00-14.30,FT8,Keamanan Data dan Informasi,V-B,Septian Geges
+Senin,3,12.00-14.30,GKTA-LT5,Basis Data I,III-B,Efrans Christian
+Senin,4,14.30-17.00,FT6,Agama Hindu/Kaharingan,III-A+III-B,Dhanu Pitoyo
+Selasa,1,07.00-09.30,FT4,Agama Kristen,III-A+III-B,Suryadi
+Selasa,1,07.00-09.30,GKTA-LT5,Pengantar Teknik Informatika,I-A,Felicia Sylviana
+Selasa,2,09.30-12.00,GKTA-LT4,Penjaminan Mutu Perangkat Lunak,VII,Deddy Ronaldo
+Selasa,2,09.30-12.00,GKTA-LT5,Arsitektur dan Organisasi Komputer,I-A,Jadiaman Parhusip
+Selasa,3,12.00-14.30,FT6,Analisis dan Desain Perangkat Lunak,V-B,Deddy Ronaldo
+Selasa,3,12.00-14.30,FT7,Deep Learning,VII,Novera Kristianti
+Selasa,3,12.00-14.30,FT8,Metodologi Penelitian,V-A,Felicia Sylviana
+Selasa,4,14.30-17.00,AUDIT,Data Mining,V-A,Nahumi Nugrahaningsih
+Selasa,4,14.30-17.00,FT9,Administrasi Basis Data,VII,Devi Karolita
+Rabu,1,07.00-09.30,AUDIT,Algoritma dan Pemrograman I,I-B,Abertun Sagit Sahay
+Rabu,1,07.00-09.30,FT6,Pengolahan Citra Digital,V-A,Deddy Ronaldo
+Rabu,1,07.00-09.30,GKTA-LT5,Sistem Digital,I-A,Nahumi Nugrahaningsih
+Rabu,2,09.30-12.00,AUDIT,Pancasila,V-A+V-B,Dody Ariyantho Kusma Wijaya
+Rabu,2,09.30-12.00,FT8,Pengantar Teknik Informatika,I-B,Jadiaman Parhusip
+Rabu,2,09.30-12.00,FT9,Kecerdasan Buatan,III-B,Rony Teguh
+Rabu,2,09.30-12.00,GKTA-LT5,Requirement Engineering,VII,Ressa Priskila
+Rabu,3,12.00-14.30,FT8,Arsitektur dan Organisasi Komputer,I-B,Rony Teguh
+Rabu,3,12.00-14.30,GKTA-LT4,Metodologi Penelitian,V-B,Devi Karolita
+Rabu,4,14.30-17.00,FT7,Kompleksitas Algoritma,III-A,Agus Sehatman Saragih
+Rabu,4,14.30-17.00,GKTA-LT4,Data Mining,V-B,Efrans Christian
+Kamis,1,07.00-09.30,AUDIT,Algoritma dan Pemrograman I,I-A,Widiatry
+Kamis,1,07.00-09.30,FT9,Agama Islam,III-A+III-B,Syamhudian Noor
+Kamis,1,07.00-09.30,GKTA-LT4,Visualisasi Data,VII,Ariesta Lestari
+Kamis,2,09.30-12.00,FT5,Interaksi Manusia dan Komputer,III-B,Licantik
+Kamis,2,09.30-12.00,FT8,Logika Diskrit,I-A,Widiatry
+Kamis,2,09.30-12.00,GKTA-LT4,Jaringan Komputer,III-A,Agus Sehatman Saragih
+Kamis,3,12.00-14.30,FT5,Keamanan Data dan Informasi,V-A,Agus Sehatman Saragih
+Kamis,3,12.00-14.30,FT6,Pemrograman Berorientasi Objek,III-A,Widiatry
+Kamis,3,12.00-14.30,GKTA-LT5,Jaringan Komputer,III-B,Septian Geges
+Kamis,4,14.30-17.00,FT6,Basis Data I,III-A,Devi Karolita
+Kamis,4,14.30-17.00,GKTA-LT5,Pengolahan Citra Digital,V-B,Nahumi Nugrahaningsih
+Jumat,1,07.00-09.30,FT8,Analisis dan Desain Perangkat Lunak,V-A,Ressa Priskila
+Jumat,1,07.00-09.30,GKTA-LT4,Agama Katolik,III-A+III-B,Yosep
+Jumat,2,09.30-12.00,GKTA-LT5,Bahasa Inggris,III-A+III-B,Muhammad Rezeki
+Jumat,3,12.00-14.30,AUDIT,Algoritma Genetik (MKP),VII,Novera Kristianti
+Jumat,3,12.00-14.30,FT5,Interaksi Manusia dan Komputer,III-A,Devi Karolita
+Jumat,3,12.00-14.30,GKTA-LT4,Jaringan Syaraf Tiruan,V-B,Nahumi Nugrahaningsih
+Jumat,3,12.00-14.30,GKTA-LT5,Kalkulus I,I-A+I-B,Abertun Sagit Sahay
+Jumat,4,14.30-17.00,FT5,Sistem Digital,I-B,Septian Geges
+Jumat,4,14.30-17.00,FT6,Kecerdasan Buatan,III-A,Ariesta Lestari
